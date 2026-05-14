@@ -1,0 +1,47 @@
+
+body {
+    background-color: #121212;
+    color: #f1f1f1;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    transition: background-color 0.5s ease, color 0.5s ease;
+}
+
+.navbar {
+    background-color: #1f1f1f !important;
+}
+
+.nav-link, .navbar-brand {
+    color: #f1f1f1 !important;
+    transition: color 0.3s ease-in-out;
+}
+
+.nav-link:hover, .navbar-brand:hover {
+    color: #00bcd4 !important;
+}
+
+.btn-primary, .btn-success, .btn-danger, .btn-secondary {
+    transition: transform 0.2s ease-in-out;
+}
+
+.btn-primary:hover, .btn-success:hover, .btn-danger:hover, .btn-secondary:hover {
+    transform: scale(1.05);
+}
+
+img {
+    border-radius: 10px;
+    transition: transform 0.3s ease;
+}
+
+img:hover {
+    transform: scale(1.02);
+}
+
+.container h2, .container h4, .container h5 {
+    margin-top: 20px;
+    animation: fadeIn 1s ease;
+}
+
+@keyframes fadeIn {
+    0% { opacity: 0; transform: translateY(10px); }
+    100% { opacity: 1; transform: translateY(0); }
+}

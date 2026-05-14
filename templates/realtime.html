@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Deteksi Objek Real-Time</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+    <style>
+        body {
+            background-color: #121212;
+            color: white;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 0;
+        }
+
+        h1 {
+            text-align: center;
+            padding: 20px;
+            font-size: 2em;
+            color: #ffffff;
+            animation: fadeInDown 1s ease;
+        }
+
+        .video-container {
+            display: flex;
+            justify-content: center;
+            margin-top: 20px;
+            animation: fadeIn 1.5s ease;
+        }
+
+        .video-container img {
+            border-radius: 10px;
+            max-width: 90%;
+            height: auto;
+            box-shadow: 0 0 20px rgba(255, 255, 255, 0.2);
+            transition: transform 0.3s;
+        }
+
+        .video-container img:hover {
+            transform: scale(1.02);
+        }
+
+        .stop-btn {
+            display: block;
+            margin: 30px auto;
+            padding: 10px 25px;
+            background: #ff4d4d;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 1rem;
+            transition: background 0.3s ease;
+        }
+
+        .stop-btn:hover {
+            background: #e60000;
+        }
+
+        @keyframes fadeInDown {
+            from {
+                opacity: 0;
+                transform: translateY(-30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+            }
+            to {
+                opacity: 1;
+            }
+        }
+    </style>
+</head>
+<body>
+    <h1>Deteksi Objek Real-Time</h1>
+    
+    <div class="video-container">
+        <img src="{{ url_for('video_feed') }}" alt="Live Camera Feed">
+    </div>
+
+    <form action="{{ url_for('stop_cam') }}" method="get">
+        <button class="stop-btn">Stop Kamera</button>
+    </form>
+</body>
+</html>

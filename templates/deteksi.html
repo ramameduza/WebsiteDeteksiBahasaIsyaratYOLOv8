@@ -1,0 +1,9 @@
+{% extends "base.html" %}
+{% block title %}Deteksi Gambar{% endblock %}
+{% block content %}
+<h2>Deteksi Objek dari Gambar</h2>
+<form method="post" action="{{ url_for('upload_image') }}" enctype="multipart/form-data">
+    <input type="file" name="image" accept="image/*" required>
+    <input type="submit" value="Upload & Deteksi">
+</form>
+{% endblock %}

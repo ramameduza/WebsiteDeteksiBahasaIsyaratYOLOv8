@@ -1,0 +1,15 @@
+{% extends "base.html" %}
+{% block title %}Hasil Deteksi{% endblock %}
+{% block content %}
+<h2>Hasil Deteksi</h2>
+<div>
+    <p><strong>Gambar Asli:</strong></p>
+    <img src="{{ uploaded_image }}" width="300">
+</div>
+<br>
+<div>
+    <p><strong>Gambar Setelah Deteksi:</strong></p>
+    <img src="{{ result_image }}" width="300">
+</div>
+<a href="{{ url_for('deteksi') }}">Deteksi Gambar Lain</a>
+{% endblock %}
